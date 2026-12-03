@@ -3,16 +3,14 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#0b1930">
+  <meta name="theme-color" content="#08172b">
   <title>QREVO - Barcode Generator</title>
-  <meta name="description" content="Buat, kelola, dan bagikan QR Code, Dynamic QR, Short Link, serta halaman konten digital dalam satu workspace.">
-
-  <!-- Ganti septianbinsaif dengan username GitHub Anda. -->
+  <meta name="description" content="QREVO: platform digital untuk membuat QR Code, Dynamic QR, Short Link, dan halaman konten digital. Buka versi website atau unduh aplikasi Android.">
   <link rel="canonical" href="https://septianbinsaif.github.io/qrevo-preview/">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="QREVO - Barcode Generator">
   <meta property="og:title" content="QREVO - Barcode Generator">
-  <meta property="og:description" content="Platform digital untuk membuat QR Code, Dynamic QR, Short Link, dan Content Landing Page dalam satu workspace.">
+  <meta property="og:description" content="Satu workspace untuk QR Code, Dynamic QR, Short Link, dan Content Landing Page. Tersedia melalui website dan aplikasi Android.">
   <meta property="og:url" content="https://septianbinsaif.github.io/qrevo-preview/">
   <meta property="og:image" content="https://septianbinsaif.github.io/qrevo-preview/og-qrevo.jpg">
   <meta property="og:image:secure_url" content="https://septianbinsaif.github.io/qrevo-preview/og-qrevo.jpg">
@@ -21,49 +19,59 @@
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="QREVO - Barcode Generator">
-  <meta name="twitter:description" content="Platform digital untuk QR Code, Dynamic QR, Short Link, dan halaman konten digital.">
+  <meta name="twitter:description" content="Buka QREVO melalui website atau unduh aplikasi Android.">
   <meta name="twitter:image" content="https://septianbinsaif.github.io/qrevo-preview/og-qrevo.jpg">
-
   <style>
     :root{color-scheme:dark;--bg:#071426;--panel:#10243e;--line:rgba(124,191,224,.28);--cyan:#4de3df;--violet:#9985ff;--text:#f4f9ff;--muted:#adc1da}
     *{box-sizing:border-box}
-    body{margin:0;min-height:100vh;display:grid;place-items:center;padding:24px;background:radial-gradient(ellipse at 15% 15%,rgba(24,190,211,.2),transparent 40%),radial-gradient(ellipse at 85% 90%,rgba(125,77,220,.24),transparent 42%),linear-gradient(135deg,#071426,#101b35 56%,#191b3d);font-family:Inter,system-ui,-apple-system,"Segoe UI",Arial,sans-serif;color:var(--text)}
-    .shell{width:min(100%,760px);padding:clamp(24px,5vw,52px);border:1px solid var(--line);border-radius:30px;background:linear-gradient(145deg,rgba(24,47,76,.94),rgba(10,23,43,.94));box-shadow:0 28px 80px rgba(0,0,0,.38),inset 0 1px 0 rgba(255,255,255,.09);text-align:center;position:relative;overflow:hidden}
-    .shell:before{content:"";position:absolute;inset:0;background:linear-gradient(120deg,transparent 25%,rgba(70,220,226,.08),transparent 72%);pointer-events:none}
-    .brand{display:flex;align-items:center;justify-content:center;gap:14px;margin-bottom:24px}
-    .logo{width:62px;height:62px;border-radius:19px;display:grid;place-items:center;background:linear-gradient(145deg,#6af8e7,#1bb5cb 58%,#6658da);box-shadow:0 10px 22px rgba(22,202,217,.28),inset 0 2px 2px rgba(255,255,255,.6);font-size:30px;font-weight:900;color:#071a2d;text-shadow:0 1px rgba(255,255,255,.5)}
-    .brandname{text-align:left;font-size:27px;font-weight:900;letter-spacing:.08em}.tagline{text-align:left;color:var(--cyan);font-size:10px;letter-spacing:.22em;font-weight:800;margin-top:4px}
-    h1{font-size:clamp(26px,4vw,38px);margin:12px 0;color:#f7fbff}.desc{color:var(--muted);font-size:16px;line-height:1.75;max-width:590px;margin:0 auto 28px}
+    body{margin:0;min-height:100vh;display:grid;place-items:center;padding:22px;background:radial-gradient(ellipse at 12% 12%,rgba(24,190,211,.22),transparent 39%),radial-gradient(ellipse at 88% 88%,rgba(125,77,220,.26),transparent 43%),linear-gradient(135deg,#071426,#101b35 56%,#191b3d);font-family:Inter,system-ui,-apple-system,"Segoe UI",Arial,sans-serif;color:var(--text)}
+    .shell{width:min(100%,790px);padding:clamp(24px,5vw,48px);border:1px solid var(--line);border-radius:30px;background:linear-gradient(145deg,rgba(24,47,76,.96),rgba(10,23,43,.96));box-shadow:0 28px 80px rgba(0,0,0,.4),inset 0 1px 0 rgba(255,255,255,.1);text-align:center;position:relative;overflow:hidden}
+    .shell:before{content:"";position:absolute;inset:0;background:linear-gradient(120deg,transparent 23%,rgba(70,220,226,.08),transparent 72%);pointer-events:none}
+    .content{position:relative;z-index:1}
+    .brand{display:flex;align-items:center;justify-content:center;gap:14px;margin-bottom:22px}
+    .logo{width:64px;height:64px;border-radius:20px;display:grid;place-items:center;background:linear-gradient(145deg,#6af8e7,#1bb5cb 58%,#6658da);box-shadow:0 10px 24px rgba(22,202,217,.3),inset 0 2px 2px rgba(255,255,255,.65);font-size:31px;font-weight:950;color:#071a2d;text-shadow:0 1px rgba(255,255,255,.5)}
+    .brandtext{text-align:left}.brandname{font-size:28px;font-weight:950;letter-spacing:.09em}.tagline{color:var(--cyan);font-size:10px;letter-spacing:.22em;font-weight:850;margin-top:4px}
+    .eyebrow{display:inline-flex;gap:8px;align-items:center;padding:8px 13px;border:1px solid rgba(77,227,223,.25);border-radius:999px;background:rgba(22,59,84,.58);color:#baf8f0;font-size:11px;font-weight:800;letter-spacing:.12em}
+    h1{font-size:clamp(27px,4.5vw,39px);line-height:1.15;margin:17px 0 12px;color:#f7fbff}.desc{color:var(--muted);font-size:15px;line-height:1.75;max-width:600px;margin:0 auto 25px}
     .modules{display:flex;justify-content:center;gap:9px;flex-wrap:wrap;margin:0 auto 28px}.chip{border:1px solid rgba(92,202,223,.25);border-radius:999px;padding:9px 13px;background:rgba(23,54,84,.68);font-size:12px;color:#d8e8fa}
-    .action{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 26px;border-radius:15px;background:linear-gradient(135deg,#65f2df,#16b3c8);color:#071a2a;text-decoration:none;font-weight:900;box-shadow:0 7px 0 #087d94,0 16px 30px rgba(30,202,210,.18),inset 0 2px rgba(255,255,255,.75);transition:transform .15s ease}
-    .action:active{transform:translateY(5px);box-shadow:0 2px 0 #087d94,inset 0 2px rgba(255,255,255,.5)}
-    .note{color:#829bb9;font-size:12px;margin-top:24px}.spinner{display:inline-block;width:11px;height:11px;border:2px solid rgba(109,239,224,.3);border-top-color:var(--cyan);border-radius:50%;animation:spin .8s linear infinite;vertical-align:-1px;margin-right:7px}@keyframes spin{to{transform:rotate(360deg)}}
-    @media(max-width:480px){body{padding:14px}.shell{border-radius:22px;padding:26px 20px}.brandname{font-size:23px}.desc{font-size:14px}}
+    .actions{display:grid;grid-template-columns:1fr 1fr;gap:15px;max-width:570px;margin:0 auto}
+    .action{min-height:62px;padding:13px 18px;border-radius:17px;display:flex;align-items:center;justify-content:center;gap:11px;text-decoration:none;font-weight:900;font-size:15px;transition:transform .16s ease,filter .16s ease;}
+    .action:hover{transform:translateY(-3px);filter:brightness(1.07)}.action:active{transform:translateY(4px)}
+    .action-web{background:linear-gradient(135deg,#6af5df,#1bb5cb);color:#071a2a;box-shadow:0 7px 0 #087d94,0 16px 30px rgba(30,202,210,.2),inset 0 2px rgba(255,255,255,.75)}
+    .action-apk{background:linear-gradient(135deg,#a69aff,#6d68d9);color:#fff;box-shadow:0 7px 0 #454398,0 16px 30px rgba(125,105,220,.2),inset 0 2px rgba(255,255,255,.48)}
+    .action:active{box-shadow:0 2px 0 rgba(0,0,0,.4),inset 0 2px rgba(255,255,255,.3)}
+    .action svg{width:21px;height:21px;flex:none}
+    .apk-note{font-size:12px;color:#a8bdd7;margin:16px auto 0;line-height:1.6}
+    .credit{border-top:1px solid rgba(124,191,224,.18);margin-top:30px;padding-top:19px;color:#829bb9;font-size:12px;line-height:1.7}.credit strong{color:#d9e7fa}
+    @media(max-width:560px){body{padding:13px}.shell{border-radius:23px;padding:25px 19px}.brandname{font-size:24px}.desc{font-size:14px}.actions{grid-template-columns:1fr;gap:13px}.action{min-height:58px}}
   </style>
 </head>
 <body>
   <main class="shell">
-    <div class="brand"><div class="logo" aria-hidden="true">▦</div><div><div class="brandname">QREVO</div><div class="tagline">BARCODE GENERATOR</div></div></div>
-    <h1>Smart Digital Link Workspace</h1>
-    <p class="desc">Satu ruang kerja untuk membuat dan mengelola Static QR Code, Dynamic QR Code, Short Link, halaman konten digital, serta statistik penggunaan dengan tampilan modern.</p>
-    <div class="modules"><span class="chip">Static QR</span><span class="chip">Dynamic QR</span><span class="chip">Short Link</span><span class="chip">Content Landing Page</span></div>
-    <a class="action" id="openQrevo" href="#">Buka QREVO</a>
-    <div class="note"><span class="spinner"></span>Menghubungkan ke ruang kerja QREVO…</div>
+    <div class="content">
+      <div class="brand">
+        <div class="logo" aria-hidden="true">▦</div>
+        <div class="brandtext"><div class="brandname">QREVO</div><div class="tagline">BARCODE GENERATOR</div></div>
+      </div>
+      <div class="eyebrow">SMART DIGITAL LINK WORKSPACE</div>
+      <h1>Satu QREVO, dua cara mengakses.</h1>
+      <p class="desc">Kelola Static QR Code, Dynamic QR Code, Short Link, Content Landing Page, dan statistik dalam satu workspace. Pilih akses melalui website atau gunakan aplikasi Android.</p>
+      <div class="modules">
+        <span class="chip">Static QR</span><span class="chip">Dynamic QR</span><span class="chip">Short Link</span><span class="chip">Content Landing Page</span>
+      </div>
+      <div class="actions">
+        <a class="action action-web" href="https://is.gd/QREVO" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10Z"/></svg>
+          Buka lewat Website
+        </a>
+        <a class="action action-apk" href="./QREVO-BARCODE-GENERATOR.apk" download="QREVO-BARCODE-GENERATOR.apk">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0 4-4m-4 4-4-4"/><path d="M5 17v3h14v-3"/></svg>
+          Download APK Android
+        </a>
+      </div>
+      <p class="apk-note">Aplikasi Android QREVO · File APK · Unduhan langsung dari halaman resmi QREVO.</p>
+      <div class="credit">Dibuat dan dikembangkan oleh<br><strong>Septian Syahputra, A.Md.Kom</strong></div>
+    </div>
   </main>
-  <script>
-    // Ganti dengan URL Web App QREVO aktif yang berakhiran /exec.
-    const QREVO_APP_URL = "https://script.google.com/macros/s/AKfycbzWlb95cJWpLDwfCqe309BSUtssckspKpTgReOZN53rrYaCSEn5-5wzFTpRky-_Hht6/exec";
-    const button = document.getElementById('openQrevo');
-    if (QREVO_APP_URL && QREVO_APP_URL.indexOf('https://') === 0 && QREVO_APP_URL.endsWith('/exec')) {
-      button.href = QREVO_APP_URL;
-      // Bot preview membaca meta tag statis dan tidak perlu menjalankan JavaScript.
-      // Browser manusia dialihkan setelah jeda singkat agar halaman preview sempat tampil.
-      window.setTimeout(() => window.location.replace(QREVO_APP_URL), 900);
-    } else {
-      button.textContent = 'Konfigurasi URL QREVO belum diisi';
-      button.removeAttribute('href');
-      button.style.opacity = '.65';
-    }
-  </script>
 </body>
 </html>
