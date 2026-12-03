@@ -1,0 +1,9 @@
+{
+  "name": "QREVO - Barcode Generator",
+  "short_name": "QREVO",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#070d19",
+  "theme_color": "#07101f",
+  "icons": [{"src":"./favicon.svg","sizes":"any","type":"image/svg+xml","purpose":"any"}]
+}
